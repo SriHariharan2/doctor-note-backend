@@ -9,7 +9,7 @@ const MONGODB_URI = process.env.MONGODB_URI;
 const ORIGIN = process.env.ORIGIN || '*';
 
 app.use(express.json());
-app.use(cors({ origin: ORIGIN }));
+app.use(cors());
 
 // connect to MongoDB
 mongoose.connect(MONGODB_URI)
